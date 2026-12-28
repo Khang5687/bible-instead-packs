@@ -6,7 +6,7 @@ They were made on 2026-12-23 and 2026-12-29 from the files their makers give out
 
 | File | Bible | Language | What is in it | Licence | Licence page |
 |---|---|---|---|---|---|
-| `vandyck-bcfa89e6369a.zip` | الكتاب المقدس، ترجمة فان دايك | Arabic | whole Bible | Public domain | [eBible.org](https://ebible.org/arb-vd/copyright.htm) |
+| `vandyck-725fb3aba3dd.zip` | الكتاب المقدس، ترجمة فان دايك | Arabic | whole Bible | Public domain | [eBible.org](https://ebible.org/arb-vd/copyright.htm) |
 | `nav-ar-dd415f270364.zip` | كتاب الحياة | Arabic | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/arbnav/copyright.htm) |
 | `ben-irv-fb2fca6dec31.zip` | ইন্ডিয়ান রিভাইজড ভার্সন (IRV) | Bengali | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/benirv/copyright.htm) |
 | `cmncbs-38da7a6c558a.zip` | 圣经当代译本开放资源 | Chinese | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/cmncbs/copyright.htm) |
@@ -38,7 +38,9 @@ They were made on 2026-12-23 and 2026-12-29 from the files their makers give out
 | `kthd-d0460a8415c9.zip` | Kinh Thánh Hiện Đại 2015 (bản mở) | Vietnamese | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/details.php?id=vieovcb) |
 | `vi-ulb-b1d94b8601e5.zip` | Unlocked Literal Bible | Vietnamese | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [unfoldingWord](https://git.door43.org/Door43-Catalog/vi_ulb/raw/tag/v6.6/LICENSE.md) |
 
-Files of 2026-12-23, for older apps: `web-ba92a68a6dea.zip`, `rv1909-13f186212951.zip`, `nbv-504ef1fff0b4.zip`, `nbv-pt-77f5598a6a61.zip`, `biblia-livre-c193c306fcba.zip`, `luther1912-c1db3ad3db6b.zip`. Same Bibles, same words.
+Older files, for older apps: `web-ba92a68a6dea.zip`, `rv1909-13f186212951.zip`, `nbv-504ef1fff0b4.zip`, `nbv-pt-77f5598a6a61.zip`, `biblia-livre-c193c306fcba.zip`, `luther1912-c1db3ad3db6b.zip`, `vandyck-bcfa89e6369a.zip`. Same Bibles, same words.
+
+The two texts that come inside the app (KTHĐ 2015 and the Simplified Text): [app-texts.html](app-texts.html).
 
 ## Credits
 
