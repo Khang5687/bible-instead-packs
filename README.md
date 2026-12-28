@@ -1,28 +1,75 @@
 # Bible Instead: Bible files
 
-Whole Bibles that people can download inside the Bible Instead app. Each file is one Bible. The letters at the end of a file's name come from its content, so a file never changes once it is here.
+Bibles that people can download inside the Bible Instead app. Each file is one Bible. The letters at the end of a file's name come from its content, so a file never changes once it is here. A newer file of the same Bible has another name, and the old one stays for older apps.
 
-All of them were made on 2026-12-23 from the files at [eBible.org](https://ebible.org). Only Bibles that may be shared are here.
+They were made on 2026-12-23 and 2026-12-29 from the files their makers give out. Only Bibles that may be shared are here.
 
-| File | Bible | Language | Licence | Source |
-|---|---|---|---|---|
-| `web-ba92a68a6dea.zip` | World English Bible | English | Public domain | [eBible.org](https://ebible.org/engwebp/copyright.htm) |
-| `rv1909-13f186212951.zip` | Reina Valera 1909 | Spanish | Public domain | [eBible.org](https://ebible.org/spaRV1909/copyright.htm) |
-| `nbv-504ef1fff0b4.zip` | Nueva Biblia Viva | Spanish | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/spaonbv/copyright.htm) |
-| `nbv-pt-77f5598a6a61.zip` | Nova Bíblia Viva | Portuguese | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/poronbv/copyright.htm) |
-| `biblia-livre-c193c306fcba.zip` | Bíblia Livre | Portuguese | [CC BY 3.0 BR](http://creativecommons.org/licenses/by/3.0/br/) | [eBible.org](https://ebible.org/porbr2018/copyright.htm) |
-| `luther1912-c1db3ad3db6b.zip` | Lutherbibel 1912 | German | Public domain | [eBible.org](https://ebible.org/deu1912/copyright.htm) |
+| File | Bible | Language | What is in it | Licence | Licence page |
+|---|---|---|---|---|---|
+| `vandyck-bcfa89e6369a.zip` | الكتاب المقدس، ترجمة فان دايك | Arabic | whole Bible | Public domain | [eBible.org](https://ebible.org/arb-vd/copyright.htm) |
+| `nav-ar-dd415f270364.zip` | كتاب الحياة | Arabic | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/arbnav/copyright.htm) |
+| `ben-irv-fb2fca6dec31.zip` | ইন্ডিয়ান রিভাইজড ভার্সন (IRV) | Bengali | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/benirv/copyright.htm) |
+| `cmncbs-38da7a6c558a.zip` | 圣经当代译本开放资源 | Chinese | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/cmncbs/copyright.htm) |
+| `cmncbt-99c52afe9451.zip` | 聖經當代譯本開放資源 | Chinese | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/cmncbt/copyright.htm) |
+| `nld1917-f7be28c4adc9.zip` | De Heilige Schrift 1917 | Dutch | whole Bible | Public domain | [eBible.org](https://ebible.org/nld/copyright.htm) |
+| `darby-c9685755118d.zip` | Darby Translation | English | whole Bible | Public domain | [eBible.org](https://ebible.org/engDBY/copyright.htm) |
+| `lsv-9cbdab52f79f.zip` | Literal Standard Version | English | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/englsv/copyright.htm) |
+| `msb-faaeeb79e82e.zip` | Majority Standard Bible | English | whole Bible | Public domain | [eBible.org](https://ebible.org/engmsb/copyright.htm) |
+| `ust-dc57df2178b0.zip` | Simplified Text (translation aid) | English | 61 books | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [unfoldingWord](https://git.door43.org/unfoldingWord/en_ust/raw/tag/v92/LICENSE.md) |
+| `web-92dd1a136e1c.zip` | World English Bible | English | whole Bible | Public domain | [eBible.org](https://ebible.org/engwebp/copyright.htm) |
+| `ylt-671ff814a1a0.zip` | Young's Literal Translation | English | whole Bible | Public domain | [eBible.org](https://ebible.org/engylt/copyright.htm) |
+| `ostervald-70f6ef80b041.zip` | Bible Ostervald | French | whole Bible | Public domain | [eBible.org](https://ebible.org/fra_fob/copyright.htm) |
+| `luther1912-772befd290fa.zip` | Lutherbibel 1912 | German | whole Bible | Public domain | [eBible.org](https://ebible.org/deu1912/copyright.htm) |
+| `hin-irv-64ad9501b253.zip` | इंडियन रिवाइज्ड वर्जन (IRV) हिंदी | Hindi | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/hin2017/copyright.htm) |
+| `tsi-0c4ba311731a.zip` | Alkitab Terjemahan Sederhana Indonesia | Indonesian | 48 books | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/ind/copyright.htm) |
+| `riveduta-4aa47f32a677.zip` | Riveduta 1927 | Italian | whole Bible | Public domain | [eBible.org](https://ebible.org/ita1927/copyright.htm) |
+| `mar-irv-aaeac174b4f3.zip` | इंडियन रीवाइज्ड वर्जन (IRV) | Marathi | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/mar/copyright.htm) |
+| `biblia-livre-5046e230e772.zip` | Bíblia Livre | Portuguese | whole Bible | [CC BY 3.0 BR](http://creativecommons.org/licenses/by/3.0/br/) | [eBible.org](https://ebible.org/porbr2018/copyright.htm) |
+| `nbv-pt-0b9e7aabaa37.zip` | Nova Bíblia Viva | Portuguese | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/poronbv/copyright.htm) |
+| `rusfb-5c61cde7b1a3.zip` | Библия свободы (черновик) | Russian | whole Bible | Public domain | [eBible.org](https://ebible.org/rusfb/copyright.htm) |
+| `nbv-dfa4d8b071ce.zip` | Nueva Biblia Viva | Spanish | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/spaonbv/copyright.htm) |
+| `rv1909-b8e1ec794a7c.zip` | Reina Valera 1909 | Spanish | whole Bible | Public domain | [eBible.org](https://ebible.org/spaRV1909/copyright.htm) |
+| `neno-5118623b47b1.zip` | Toleo Wazi Neno: Bibilia Takatifu | Swahili | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/swhonen/copyright.htm) |
+| `tglulb-b91b1a0f15f8.zip` | Banal na Bibliya | Tagalog | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/tglulb/copyright.htm) |
+| `tam-irv-1bfad3c201f8.zip` | இண்டியன் ரிவைஸ்டு வெர்ஸன் (IRV) | Tamil | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/tam2017/copyright.htm) |
+| `tel-irv-13367d7f0bcb.zip` | ఇండియన్ రివైజ్డ్ వెర్షన్ (IRV) | Telugu | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/tel2017/copyright.htm) |
+| `turobt-4aab2918949e.zip` | Açık Lisans Temel Türkçe Tercüme İncil | Turkish | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/turobt/copyright.htm) |
+| `urdoucv-20b38e5ec97d.zip` | آزادانہ اردو ہم عصر ترجمہ | Urdu | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/urdoucv/copyright.htm) |
+| `kthd-d0460a8415c9.zip` | Kinh Thánh Hiện Đại 2015 (bản mở) | Vietnamese | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/details.php?id=vieovcb) |
+| `vi-ulb-b1d94b8601e5.zip` | Unlocked Literal Bible | Vietnamese | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [unfoldingWord](https://git.door43.org/Door43-Catalog/vi_ulb/raw/tag/v6.6/LICENSE.md) |
+
+Files of 2026-12-23, for older apps: `web-ba92a68a6dea.zip`, `rv1909-13f186212951.zip`, `nbv-504ef1fff0b4.zip`, `nbv-pt-77f5598a6a61.zip`, `biblia-livre-c193c306fcba.zip`, `luther1912-c1db3ad3db6b.zip`. Same Bibles, same words.
 
 ## Credits
 
-- **Nueva Biblia Viva:** Copyright © 2006, 2008 by Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
-- **Nova Bíblia Viva:** Copyright © 2007, 2010 by Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
-- **Bíblia Livre:** © 2018 Diego Santos, Mario Sérgio e Marco Teles (sites.google.com/site/biblialivre).
+- **كتاب الحياة** (Arabic): Copyright © 1988, 1997, 2012 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
+- **ইন্ডিয়ান রিভাইজড ভার্সন (IRV)** (Bengali): Copyright © 2018, 2019 Bridge Connectivity Solutions Pvt. Ltd.
+- **圣经当代译本开放资源** (Chinese): Copyright © 1979,2005,2007,2011,2022 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
+- **聖經當代譯本開放資源** (Chinese): Copyright © 1979,2005,2007,2012,2023 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
+- **Literal Standard Version** (English): Copyright © 2020 Covenant Press.
+- **Simplified Text (translation aid)** (English): Copyright © 2022 by unfoldingWord. The original work by unfoldingWord is available from https://www.unfoldingword.org/ust. Based on A Translation For Translators by Ellis W. Deibler, Jr. (CC BY-SA 4.0), https://git.door43.org/Door43/T4T. Footnotes, word alignments and markup omitted.
+- **इंडियन रिवाइज्ड वर्जन (IRV) हिंदी** (Hindi): Copyright © 2017, 2018, 2019 Bridge Connectivity Solutions.
+- **Alkitab Terjemahan Sederhana Indonesia** (Indonesian): Copyright © 2021 oleh Yayasan Alkitab BahasaKita (Albata) dan Pioneer Bible Translators International.
+- **इंडियन रीवाइज्ड वर्जन (IRV)** (Marathi): Copyright © 2017, 2019 Bridge Connectivity Solutions.
+- **Bíblia Livre** (Portuguese): Bíblia Livre © 2018 Diego Santos, Mario Sérgio e Marco Teles (sites.google.com/site/biblialivre).
+- **Nova Bíblia Viva** (Portuguese): Copyright © 2007, 2010 by Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
+- **Nueva Biblia Viva** (Spanish): Copyright © 2006, 2008 by Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
+- **Toleo Wazi Neno: Bibilia Takatifu** (Swahili): Copyright © 1984, 1989, 2009, 2015 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
+- **Banal na Bibliya** (Tagalog): Copyright © 2018 Door43 World Missions Community.
+- **இண்டியன் ரிவைஸ்டு வெர்ஸன் (IRV)** (Tamil): Copyright © 2017, 2019 Bridge Connectivity Solutions.
+- **ఇండియన్ రివైజ్డ్ వెర్షన్ (IRV)** (Telugu): Copyright © 2017, 2019 Bridge Connectivity Solutions.
+- **Açık Lisans Temel Türkçe Tercüme İncil** (Turkish): Copyright © 2023 by Biblica, Inc., The Translation Trust, OM UK and Global Nomads. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
+- **آزادانہ اردو ہم عصر ترجمہ** (Urdu): Copyright © 1999, 2005, 2022, 2024 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
+- **Kinh Thánh Hiện Đại 2015 (bản mở)** (Vietnamese): Copyright © 1982, 1987, 1994, 2005, 2015 by Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
+- **Unlocked Literal Bible** (Vietnamese): Copyright © Door43 World Missions Community. Original work available at https://door43.org/.
 
 ## What was changed
 
-- In all six: footnotes, cross references, Strong's numbers and the markup of the source files are left out. The words of the Bible text are as in the source.
+- In all of them: footnotes, cross references, Strong's numbers and the markup of the source files are left out. The words of the Bible text are as in the source.
 - Lutherbibel 1912: 358 marks such as "[32:2]", a verse's number in another numbering, are left out.
 - Bíblia Livre: two stray "}" and about 1,100 spaces before a comma or a full stop are left out.
+- Literal Standard Version: the "||" marks between lines are left out.
+- Darby Translation and Banal na Bibliya: stray "*" marks are left out.
+- Bible Ostervald: seven chapters it numbers its own way (Psalms 30, 51, 52, 54, 60, 66 and 2 Corinthians 13) carry the usual verse numbers.
 
-The two Biblica files here keep their licence, CC BY-SA 4.0. They are not made or approved by Biblica.
+The files under CC BY-SA 4.0 keep that licence. They are not made or approved by the people who hold the rights.
