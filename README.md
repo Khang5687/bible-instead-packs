@@ -141,29 +141,59 @@ They were made on 2026-12-23 and 2026-12-29 from the files their makers give out
 | `mal-7a4407299ecc.zip` | ഇന്ത്യൻ റിവൈസ്ഡ് വേർഷൻ (IRV) | Malayalam | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/mal/copyright.htm) |
 | `mar-irv-aaeac174b4f3.zip` | इंडियन रीवाइज्ड वर्जन (IRV) | Marathi | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/mar/copyright.htm) |
 | `marc-6d525be0790f.zip` | मराठी समकालीन स्वतंत्र संस्करण | Marathi | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/marc/copyright.htm) |
+| `mgv-fd3ab33c7c70.zip` | Matengo: Amatengu (New Testament) | Matengo | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/mgv/copyright.htm) |
+| `mni-6f6478d35084.zip` | Meitei Bible | Meitei | New Testament | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [eBible.org](https://ebible.org/mni/copyright.htm) |
+| `mfxl-3f3246406cb7.zip` | Melo NT | Melo | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/mfxl/copyright.htm) |
+| `mfxe-a58dc8bf8133.zip` | Melo NT Ethiopic | Melo | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/mfxe/copyright.htm) |
+| `mpa-532429c46760.zip` | Mpoto NT | Mpoto | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/mpa/copyright.htm) |
+| `unx-bd40252784da.zip` | Munda NT | Munda | New Testament | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [eBible.org](https://ebible.org/unx/copyright.htm) |
+| `mwe-d02816f6df8b.zip` | Mwera Bible | Mwera | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/mwe/copyright.htm) |
+| `nag-b97957d2ee4b.zip` | Nagamese NT | Naga Pidgin | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/nag/copyright.htm) |
 | `kfw-8d311314b974.zip` | Kharam NT | Naga, Kharam | New Testament | [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0) | [eBible.org](https://ebible.org/kfw/copyright.htm) |
+| `tvt-5ef22b091c4b.zip` | Tutsa Naga NT | Naga, Tutsa | New Testament | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [eBible.org](https://ebible.org/tvt/copyright.htm) |
+| `nlx-de5cb2b628d7.zip` | Nahali: खेरलो वचन (Bible) | Nahali | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/nlx/copyright.htm) |
 | `nss-49590bcbc8a7.zip` | Nali Bible | Nali | 28 books | [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0) | [eBible.org](https://ebible.org/nss/copyright.htm) |
+| `ncr-5c8e92095f96.zip` | Ncane NT | Ncane | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/ncr/copyright.htm) |
 | `ndj-417b903b1b06.zip` | Ndamba New Testament | Ndamba | New Testament | [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0) | [eBible.org](https://ebible.org/ndj/copyright.htm) |
+| `dne-264477cff1d8.zip` | Ndendeule NT | Ndendeule | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/dne/copyright.htm) |
+| `ndg-4ae6dbcb669e.zip` | Ndengereko NT | Ndengereko | New Testament | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [eBible.org](https://ebible.org/ndg/copyright.htm) |
+| `nww-fba14f147cd9.zip` | Ndwewe NT | Ndwewe | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/nww/copyright.htm) |
 | `npioncb-21ffd918cabd.zip` | नेपाली समकालीन सर्वसुलभ संस्करण | Nepali | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/npioncb/copyright.htm) |
 | `nnq-c859cf6c7f8d.zip` | Ngindo New Testament | Ngindo | New Testament | [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0) | [eBible.org](https://ebible.org/nnq/copyright.htm) |
+| `xnj-6d1797c1fa3f.zip` | Ngoni NT | Ngoni | New Testament | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [eBible.org](https://ebible.org/xnj/copyright.htm) |
 | `ngp-413c9f26d393.zip` | Nguu New Testament | Nguu | New Testament | [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0) | [eBible.org](https://ebible.org/ngp/copyright.htm) |
 | `nii-f696dd87c7d8.zip` | Nii NT | Nii | New Testament | [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0) | [eBible.org](https://ebible.org/nii/copyright.htm) |
 | `nde-3cdb1961087c.zip` | IBhayibhili Elingcwele | North Ndebele | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/nde/copyright.htm) |
+| `noblb-e6ff54c6a64e.zip` | Norwegian Living NT | Norwegian | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/noblb/copyright.htm) |
 | `ory-5726d213c353.zip` | ଇଣ୍ଡିୟାନ ରିୱାଇସ୍ଡ୍ ୱରସନ୍ ଓଡିଆ | Odia | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/ory/copyright.htm) |
 | `eri-9c34191f5d3f.zip` | Ogea NT | Ogea | New Testament | [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0) | [eBible.org](https://ebible.org/eri/copyright.htm) |
 | `gaz-fa2d7474c7de.zip` | Kitaaba Qulqulluu, Hiikkaa Ammayyaa Banamaa Haaraa | Oromo | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/gaz/copyright.htm) |
+| `oyde-43e9e3547eed.zip` | Oyde NT Ethiopic | Oyda | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/oyde/copyright.htm) |
+| `oydl-f6909bd5ca5f.zip` | Oyda NT Latin | Oyda | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/oydl/copyright.htm) |
+| `bfz-5c329597ddbc.zip` | Baghlayani Bible | Pahari, Mahasu | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/bfz/copyright.htm) |
 | `ptp-9b96713009f6.zip` | Patep NT | Patep | New Testament | [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0) | [eBible.org](https://ebible.org/ptp/copyright.htm) |
 | `pesopcb-7a3514613bbf.zip` | ترجمه معاصر فارسی | Persian | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/pesopcb/copyright.htm) |
+| `poy-0c76f073bf0f.zip` | The New Testament in Pogoro | Pogolo | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/poy/copyright.htm) |
 | `polubg-f2d213b9e73a.zip` | Polish Updated Gdansk Bible | Polish | whole Bible | [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0) | [eBible.org](https://ebible.org/polubg/copyright.htm) |
 | `biblia-livre-5046e230e772.zip` | Bíblia Livre | Portuguese | whole Bible | [CC BY 3.0 BR](http://creativecommons.org/licenses/by/3.0/br/) | [eBible.org](https://ebible.org/porbr2018/copyright.htm) |
 | `nbv-pt-0b9e7aabaa37.zip` | Nova Bíblia Viva | Portuguese | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/poronbv/copyright.htm) |
 | `pan-d8ea1a66cc95.zip` | ਇੰਡਿਅਨ ਰਿਵਾਇਜ਼ਡ ਵਰਜ਼ਨ (IRV) | Punjabi | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/pan/copyright.htm) |
 | `rai-7c2c4094acbe.zip` | Ramoaaina NT+ | Ramoaaina | 28 books | [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0) | [eBible.org](https://ebible.org/rai/copyright.htm) |
+| `lag-5e4469ef6ac1.zip` | Rangi NT | Rangi | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/lag/copyright.htm) |
+| `rhgc-5033093856cc.zip` | Rohingya: Kitabul Mukaddos or Injil Córif (Bible) | Rohingya | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/rhgc/copyright.htm) |
+| `rmna-bd45e0e2e330.zip` | Balkans Arli Bible | Romani | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/rmna/copyright.htm) |
+| `rmychergash-ee4f42d5c292.zip` | Chergash NT | Romani, Vlax | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/rmyChergash/copyright.htm) |
+| `rmygurbet-39a7c2ae0dea.zip` | Gurbet NT | Romani, Vlax | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/rmyGurbet/copyright.htm) |
 | `ronbl-71f7d9234d41.zip` | Romanian Free Holy Bible | Romanian | New Testament | Public domain | [eBible.org](https://ebible.org/ronbl/copyright.htm) |
 | `rusfb-5c61cde7b1a3.zip` | Библия свободы (черновик) | Russian | whole Bible | Public domain | [eBible.org](https://ebible.org/rusfb/copyright.htm) |
 | `russyn-4f24843df33b.zip` | Синодальный перевод | Russian | whole Bible | Public domain | [eBible.org](https://ebible.org/russyn/copyright.htm) |
 | `apb-8ba00179212a.zip` | Sa'a New Testament | Sa'a | New Testament | [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0) | [eBible.org](https://ebible.org/apb/copyright.htm) |
+| `sav-a7e3d7855851.zip` | Saafi-Saafi Bible | Saafi-Saafi | 30 books | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/sav/copyright.htm) |
+| `sbk-5a088cea813a.zip` | Safwa NT | Safwa | New Testament | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [eBible.org](https://ebible.org/sbk/copyright.htm) |
+| `sch-1d3e2fc4ca57.zip` | Sakachep NT | Sakachep | New Testament | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [eBible.org](https://ebible.org/sch/copyright.htm) |
 | `sbe-3b868405b64c.zip` | Saliba NT | Saliba | New Testament | [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0) | [eBible.org](https://ebible.org/sbe/copyright.htm) |
+| `sanbur-d4bc2419c61c.zip` | Sanskrit Language NT in Burmese Script | Sanskrit | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/sanbur/copyright.htm) |
+| `sandev-d46b4c097788.zip` | Sanskrit NT in Devanagari Script | Sanskrit | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/sandev/copyright.htm) |
 | `sna-a97d080840ad.zip` | Bhaibheri Dzvene MuChiShona Chanhasi | Shona | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/sna/copyright.htm) |
 | `nbv-dfa4d8b071ce.zip` | Nueva Biblia Viva | Spanish | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/spaonbv/copyright.htm) |
 | `rv1909-b8e1ec794a7c.zip` | Reina Valera 1909 | Spanish | whole Bible | Public domain | [eBible.org](https://ebible.org/spaRV1909/copyright.htm) |
@@ -311,26 +341,56 @@ Old pictures for the 3D Bible ([pictures-3fd5378ac62d.zip](pictures-3fd5378ac62d
 - **ഇന്ത്യൻ റിവൈസ്ഡ് വേർഷൻ (IRV)** (Malayalam): Copyright © 2017, 2019 Bridge Communication Systems.
 - **इंडियन रीवाइज्ड वर्जन (IRV)** (Marathi): Copyright © 2017, 2019 Bridge Connectivity Solutions.
 - **मराठी समकालीन स्वतंत्र संस्करण** (Marathi): Copyright © 1978, 1982, 2008, 2022, 2024 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
+- **Matengo: Amatengu (New Testament)** (Matengo): Copyright © 2020 The Word for the World International.
+- **Meitei Bible** (Meitei): Copyright © 2022 The Word for the World International.
+- **Melo NT** (Melo): Copyright © The Word for the World International.
+- **Melo NT Ethiopic** (Melo): Copyright © 2025 The Word for the World International.
+- **Mpoto NT** (Mpoto): Copyright © 2020 The Word for the World International.
+- **Munda NT** (Munda): Copyright © 2020 The Word for the World International.
+- **Mwera Bible** (Mwera): Copyright © 2020 Pioneer Bible Translators and The Word for the World International.
+- **Nagamese NT** (Naga Pidgin): Copyright © 2019 Bridge Connectivity Solutions.
 - **Kharam NT** (Naga, Kharam): Copyright © 2021 The Word for the World International. Reformatted, words unchanged.
+- **Tutsa Naga NT** (Naga, Tutsa): Copyright © 2018 The Word for the World International.
+- **Nahali: खेरलो वचन (Bible)** (Nahali): Copyright © 2020 The Word for the World International.
 - **Nali Bible** (Nali): Copyright © 2008, 2012, 2020, 2025 PNG Bible Translation Association. Reformatted, words unchanged.
+- **Ncane NT** (Ncane): Copyright © 2020 Wycliffe Bible Translators, Inc.
 - **Ndamba New Testament** (Ndamba): Copyright © 2014 The Word for the World and Pioneer Bible Translators. Reformatted, words unchanged.
+- **Ndendeule NT** (Ndendeule): Copyright © 2020 The Word for the World International.
+- **Ndengereko NT** (Ndengereko): Copyright © 2020 Door43 World Mission Community.
+- **Ndwewe NT** (Ndwewe): Copyright © 2025 The Word for the World International.
 - **नेपाली समकालीन सर्वसुलभ संस्करण** (Nepali): Copyright © 1998, 2006, 2021, 2024 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
 - **Ngindo New Testament** (Ngindo): Copyright © 2015 The Word for the World. Reformatted, words unchanged.
+- **Ngoni NT** (Ngoni): Copyright © 2020 The Word for the World International.
 - **Nguu New Testament** (Nguu): Copyright © 2014 The Word for the World and Pioneer Bible Translators. Reformatted, words unchanged.
 - **Nii NT** (Nii): Copyright © 1980 Wycliffe Bible Translators, Inc. Reformatted, words unchanged.
 - **IBhayibhili Elingcwele** (North Ndebele): Copyright © 2003, 2006, 2022 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
+- **Norwegian Living NT** (Norwegian): Copyright © 1978, 1988, 2005 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
 - **ଇଣ୍ଡିୟାନ ରିୱାଇସ୍ଡ୍ ୱରସନ୍ ଓଡିଆ** (Odia): Copyright © 2017, 2019, 2021 Bridge Connectivity Solutions.
 - **Ogea NT** (Ogea): Copyright © 2013 Wycliffe Bible Translators, Inc. Reformatted, words unchanged.
 - **Kitaaba Qulqulluu, Hiikkaa Ammayyaa Banamaa Haaraa** (Oromo): Copyright © 2022 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
+- **Oyde NT Ethiopic** (Oyda): Copyright © 2025 The Word for the World International.
+- **Oyda NT Latin** (Oyda): Copyright © 2025 The Word for the World International.
+- **Baghlayani Bible** (Pahari, Mahasu): Copyright © 2021 The Love Fellowship.
 - **Patep NT** (Patep): Copyright © 1986 Wycliffe Bible Translators, Inc. Reformatted, words unchanged.
 - **ترجمه معاصر فارسی** (Persian): Copyright © 2022 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
+- **The New Testament in Pogoro** (Pogolo): Copyright © 2014 Pioneer Bible Translators.
 - **Polish Updated Gdansk Bible** (Polish): Copyright © 2018 Fundacja Wrota Nadziei. Reformatted, words unchanged.
 - **Bíblia Livre** (Portuguese): Bíblia Livre © 2018 Diego Santos, Mario Sérgio e Marco Teles (sites.google.com/site/biblialivre).
 - **Nova Bíblia Viva** (Portuguese): Copyright © 2007, 2010 by Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
 - **ਇੰਡਿਅਨ ਰਿਵਾਇਜ਼ਡ ਵਰਜ਼ਨ (IRV)** (Punjabi): Copyright © 2017, 2019 Bridge Connectivity Solutions.
 - **Ramoaaina NT+** (Ramoaaina): Copyright © 2006, 2023 Wycliffe Bible Translators, Inc. and Wycliffe Sweden. Reformatted, words unchanged.
+- **Rangi NT** (Rangi): Copyright © 2023 Wycliffe Bible Translators, Inc.
+- **Rohingya: Kitabul Mukaddos or Injil Córif (Bible)** (Rohingya): Copyright © 2024 The Word for the World International and Rohingya East Asia Translation.
+- **Balkans Arli Bible** (Romani): Copyright © 2025 The Word for the World International.
+- **Chergash NT** (Romani, Vlax): Copyright © 2018 Pioneers.
+- **Gurbet NT** (Romani, Vlax): Copyright © 2018 The Word for the World International.
 - **Sa'a New Testament** (Sa'a): Copyright © 2005 Wycliffe Bible Translators, Inc. Reformatted, words unchanged.
+- **Saafi-Saafi Bible** (Saafi-Saafi): Copyright © 2019 Wycliffe Bible Translators, Inc.
+- **Safwa NT** (Safwa): Copyright © 2020 Door43 Worldwide Mission Community.
+- **Sakachep NT** (Sakachep): Copyright © 2017 The Word for the World International.
 - **Saliba NT** (Saliba): Copyright © 2007, 2013, 2017, 2021 Wycliffe Bible Translators, Inc. Reformatted, words unchanged.
+- **Sanskrit Language NT in Burmese Script** (Sanskrit): Copyright © 2018 SanskritBible.in.
+- **Sanskrit NT in Devanagari Script** (Sanskrit): Copyright © 2018 SanskritBible.in.
 - **Bhaibheri Dzvene MuChiShona Chanhasi** (Shona): Copyright © 2005, 2018 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
 - **Nueva Biblia Viva** (Spanish): Copyright © 2006, 2008 by Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
 - **Palabra de Dios para ti** (Spanish): Copyright © 2020 Asociacion Biblica Latinoamericana. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
