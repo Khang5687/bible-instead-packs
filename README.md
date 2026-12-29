@@ -30,13 +30,18 @@ They were made on 2026-12-23 and 2026-12-29 from the files their makers give out
 | `engfbv-ab4ba5d85067.zip` | Free Bible Version | English | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/engfbv/copyright.htm) |
 | `engulb-cd3259c37760.zip` | Unlocked Literal Bible | English | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/engULB/copyright.htm) |
 | `engwebster-d9be3f984d86.zip` | Noah Webster Bible | English | whole Bible | Public domain | [eBible.org](https://ebible.org/engwebster/copyright.htm) |
+| `engojb-538eb5312c98.zip` | The Orthodox Jewish Bible | English | whole Bible | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [eBible.org](https://ebible.org/engojb/copyright.htm) |
 | `epo-50b3db127fe7.zip` | Londona Biblio | Esperanto | whole Bible | Public domain | [eBible.org](https://ebible.org/epo/copyright.htm) |
 | `ewe-34646457fe30.zip` | Agbenya La | Ewe | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/ewe/copyright.htm) |
 | `ostervald-70f6ef80b041.zip` | Bible Ostervald | French | whole Bible | Public domain | [eBible.org](https://ebible.org/fra_fob/copyright.htm) |
+| `frajnd-ce618ff6d7a5.zip` | Bible J.N. Darby | French | whole Bible | Public domain | [eBible.org](https://ebible.org/frajnd/copyright.htm) |
+| `fralsg-dfb329566781.zip` | Louis Segond 1910 | French | whole Bible | Public domain | [eBible.org](https://ebible.org/fraLSG/copyright.htm) |
+| `francl-86634d5d358e.zip` | Sainte Bible néo-Crampon Libre | French | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/francl/copyright.htm) |
 | `gmvl-a748ddf96a39.zip` | Geeshsha Mexaafa | Gamo | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/gmvl/copyright.htm) |
 | `luther1912-772befd290fa.zip` | Lutherbibel 1912 | German | whole Bible | Public domain | [eBible.org](https://ebible.org/deu1912/copyright.htm) |
 | `deu1951-58ea86e65314.zip` | Schlachter-Bibel 1951 | German | whole Bible | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [eBible.org](https://ebible.org/deu1951/copyright.htm) |
 | `deuelo-a5e2e578113c.zip` | Elberfelder Bibel (unrevidiert) | German | whole Bible | Public domain | [eBible.org](https://ebible.org/deuelo/copyright.htm) |
+| `deutkw-1065890e6b08.zip` | Textbibel von Kautzsch und Weizsäcker | German | whole Bible | Public domain | [eBible.org](https://ebible.org/deutkw/copyright.htm) |
 | `gofl-90a00c6dcec9.zip` | Geeshsha Maxaafa | Gofa | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/gofl/copyright.htm) |
 | `guj2017-d7d2d1db55b7.zip` | ઇન્ડિયન રીવાઇઝ્ડ વર્ઝન ગુજરાતી | Gujarati | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/guj2017/copyright.htm) |
 | `gax-b29e78dcab95.zip` | Kitaaba Woyyuu | Guji Oromo | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/gax/copyright.htm) |
@@ -55,6 +60,9 @@ They were made on 2026-12-23 and 2026-12-29 from the files their makers give out
 | `kanirv-c83b7ec1905b.zip` | ಇಂಡಿಯನ್ ರಿವೈಜ್ಡ್ ವರ್ಸನ್ (IRV) | Kannada | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/kanirv/copyright.htm) |
 | `kanokcv-e70864701ec4.zip` | ಕನ್ನಡ ಸಮಕಾಲಿಕ ಭಾಷಾಂತರ | Kannada | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/kanokcv/copyright.htm) |
 | `kik-6cc9034b8204.zip` | Kiugo Gĩtheru Kĩa Ngai | Kikuyu | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/kik/copyright.htm) |
+| `mkw-b9ba40e5b9a4.zip` | Mambu ya Nzambi | Kituba | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/mkw/copyright.htm) |
+| `latvuc-b96e2d979e76.zip` | Vulgata Clementina 1598 | Latin | whole Bible | Public domain | [eBible.org](https://ebible.org/latVUC/copyright.htm) |
+| `lin-c45c8d34bf90.zip` | Mokanda na Bomoi | Lingala | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/lin/copyright.htm) |
 | `lug-68481c7777ca.zip` | Bayibuli Entukuvu | Luganda | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/lug/copyright.htm) |
 | `luo-3152a1717159.zip` | Loko Manyien | Luo | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/luo/copyright.htm) |
 | `mdyeth-e4564a6cb464.zip` | ጌኤዦ ማፃኣፖ | Maale | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/mdyeth/copyright.htm) |
@@ -71,6 +79,7 @@ They were made on 2026-12-23 and 2026-12-29 from the files their makers give out
 | `nbv-pt-0b9e7aabaa37.zip` | Nova Bíblia Viva | Portuguese | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/poronbv/copyright.htm) |
 | `pan-d8ea1a66cc95.zip` | ਇੰਡਿਅਨ ਰਿਵਾਇਜ਼ਡ ਵਰਜ਼ਨ (IRV) | Punjabi | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/pan/copyright.htm) |
 | `rusfb-5c61cde7b1a3.zip` | Библия свободы (черновик) | Russian | whole Bible | Public domain | [eBible.org](https://ebible.org/rusfb/copyright.htm) |
+| `russyn-4f24843df33b.zip` | Синодальный перевод | Russian | whole Bible | Public domain | [eBible.org](https://ebible.org/russyn/copyright.htm) |
 | `sna-a97d080840ad.zip` | Bhaibheri Dzvene MuChiShona Chanhasi | Shona | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/sna/copyright.htm) |
 | `nbv-dfa4d8b071ce.zip` | Nueva Biblia Viva | Spanish | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/spaonbv/copyright.htm) |
 | `rv1909-b8e1ec794a7c.zip` | Reina Valera 1909 | Spanish | whole Bible | Public domain | [eBible.org](https://ebible.org/spaRV1909/copyright.htm) |
@@ -121,7 +130,9 @@ Old pictures for the 3D Bible ([pictures-3fd5378ac62d.zip](pictures-3fd5378ac62d
 - **Simplified Text (translation aid)** (English): Copyright © 2022 by unfoldingWord. The original work by unfoldingWord is available from https://www.unfoldingword.org/ust. Based on A Translation For Translators by Ellis W. Deibler, Jr. (CC BY-SA 4.0), https://git.door43.org/Door43/T4T. Footnotes, word alignments and markup omitted.
 - **Free Bible Version** (English): Copyright © 2018 Dr. Jonathan Gallagher.
 - **Unlocked Literal Bible** (English): Copyright © 2017 Door43 World Missions Community. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
+- **The Orthodox Jewish Bible** (English): Copyright © 2002-2011, 2021, 2024 Artists for Israel International.
 - **Agbenya La** (Ewe): Copyright © 1988, 2006, 2020 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
+- **Sainte Bible néo-Crampon Libre** (French): Copyright © 2022 Fraternité de Tibériade.
 - **Geeshsha Mexaafa** (Gamo): Copyright © 2024 The Word for the World International.
 - **Schlachter-Bibel 1951** (German): Copyright © 1951 Genfer Bibelgeschellschaft (Geneva Bible Society).
 - **Geeshsha Maxaafa** (Gofa): Copyright © 2024 The Word for the World International.
@@ -137,6 +148,8 @@ Old pictures for the 3D Bible ([pictures-3fd5378ac62d.zip](pictures-3fd5378ac62d
 - **ಇಂಡಿಯನ್ ರಿವೈಜ್ಡ್ ವರ್ಸನ್ (IRV)** (Kannada): Copyright © 2017, 2019 Bridge Connectivity Solutions.
 - **ಕನ್ನಡ ಸಮಕಾಲಿಕ ಭಾಷಾಂತರ** (Kannada): Copyright © 1999, 2020, 2022 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
 - **Kiugo Gĩtheru Kĩa Ngai** (Kikuyu): Copyright © 2013 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
+- **Mambu ya Nzambi** (Kituba): Copyright © 2025 Wycliffe Bible Translators, Inc.
+- **Mokanda na Bomoi** (Lingala): Copyright © 2020 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
 - **Bayibuli Entukuvu** (Luganda): Copyright © 1984, 1986, 1993, 2014 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
 - **Loko Manyien** (Luo): Copyright © 2020 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
 - **ጌኤዦ ማፃኣፖ** (Maale): Copyright © 2008 The Word for the World International and The Bible Society of Ethiopia.
@@ -179,5 +192,9 @@ Old pictures for the 3D Bible ([pictures-3fd5378ac62d.zip](pictures-3fd5378ac62d
 - Literal Standard Version: the "||" marks between lines are left out.
 - Darby Translation and Banal na Bibliya: stray "*" marks are left out.
 - Bible Ostervald: seven chapters it numbers its own way (Psalms 30, 51, 52, 54, 60, 66 and 2 Corinthians 13) carry the usual verse numbers.
+- The Orthodox Jewish Bible: marks that are not words of the text are left out.
+- Bible J.N. Darby: marks that are not words of the text are left out.
+- Sainte Bible néo-Crampon Libre: marks that are not words of the text are left out.
+- Mambu ya Nzambi: marks that are not words of the text are left out.
 
 The files under CC BY-SA 4.0 keep that licence. They are not made or approved by the people who hold the rights.
