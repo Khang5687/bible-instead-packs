@@ -6,6 +6,7 @@ They were made on 2026-12-23 and 2026-12-29 from the files their makers give out
 
 | File | Bible | Language | What is in it | Licence | Licence page |
 |---|---|---|---|---|---|
+| `am-ulb-c4bf023c6c9c.zip` | Amharic | Amharic | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [the holder's page](https://git.door43.org/Door43-Catalog/am_ulb/raw/tag/v7.2/LICENSE.md) |
 | `vandyck-725fb3aba3dd.zip` | الكتاب المقدس، ترجمة فان دايك | Arabic | whole Bible | Public domain | [eBible.org](https://ebible.org/arb-vd/copyright.htm) |
 | `nav-ar-dd415f270364.zip` | كتاب الحياة | Arabic | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/arbnav/copyright.htm) |
 | `asmfb-a0e88068c7bf.zip` | ইণ্ডিয়ান ৰিভাইচ ভাৰচন (IRV) আচামিচ | Assamese | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/asmfb/copyright.htm) |
@@ -66,6 +67,7 @@ They were made on 2026-12-23 and 2026-12-29 from the files their makers give out
 | `lug-68481c7777ca.zip` | Bayibuli Entukuvu | Luganda | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/lug/copyright.htm) |
 | `luo-3152a1717159.zip` | Loko Manyien | Luo | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/luo/copyright.htm) |
 | `mdyeth-e4564a6cb464.zip` | ጌኤዦ ማፃኣፖ | Maale | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/mdyeth/copyright.htm) |
+| `plt-ulb-2ad4f3d2b843.zip` | Plateau Malagasy | Malagasy | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [the holder's page](https://git.door43.org/Door43-Catalog/plt_ulb/raw/tag/v7.2/LICENSE.md) |
 | `malc-8c4820d65896.zip` | സ്വതന്ത്രം സമകാലിക മലയാളവിവർത്തനം | Malayalam | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/malc/copyright.htm) |
 | `mal-7a4407299ecc.zip` | ഇന്ത്യൻ റിവൈസ്ഡ് വേർഷൻ (IRV) | Malayalam | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/mal/copyright.htm) |
 | `mar-irv-aaeac174b4f3.zip` | इंडियन रीवाइज्ड वर्जन (IRV) | Marathi | whole Bible | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/mar/copyright.htm) |
@@ -114,6 +116,7 @@ Old pictures for the 3D Bible ([pictures-3fd5378ac62d.zip](pictures-3fd5378ac62d
 
 ## Credits
 
+- **Amharic** (Amharic): Copyright © Door43 World Missions Community. Original work available at https://door43.org/.
 - **كتاب الحياة** (Arabic): Copyright © 1988, 1997, 2012 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
 - **ইণ্ডিয়ান ৰিভাইচ ভাৰচন (IRV) আচামিচ** (Assamese): Copyright © 2017, 2018 Bridge Connectivity Solutions.
 - **ইন্ডিয়ান রিভাইজড ভার্সন (IRV)** (Bengali): Copyright © 2018, 2019 Bridge Connectivity Solutions Pvt. Ltd.
@@ -153,6 +156,7 @@ Old pictures for the 3D Bible ([pictures-3fd5378ac62d.zip](pictures-3fd5378ac62d
 - **Bayibuli Entukuvu** (Luganda): Copyright © 1984, 1986, 1993, 2014 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
 - **Loko Manyien** (Luo): Copyright © 2020 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
 - **ጌኤዦ ማፃኣፖ** (Maale): Copyright © 2008 The Word for the World International and The Bible Society of Ethiopia.
+- **Plateau Malagasy** (Malagasy): Copyright © Door43 World Missions Community. Original work available at https://door43.org/.
 - **സ്വതന്ത്രം സമകാലിക മലയാളവിവർത്തനം** (Malayalam): Copyright © 1997, 2005, 2017, 2020 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
 - **ഇന്ത്യൻ റിവൈസ്ഡ് വേർഷൻ (IRV)** (Malayalam): Copyright © 2017, 2019 Bridge Communication Systems.
 - **इंडियन रीवाइज्ड वर्जन (IRV)** (Marathi): Copyright © 2017, 2019 Bridge Connectivity Solutions.
@@ -196,5 +200,7 @@ Old pictures for the 3D Bible ([pictures-3fd5378ac62d.zip](pictures-3fd5378ac62d
 - Bible J.N. Darby: marks that are not words of the text are left out.
 - Sainte Bible néo-Crampon Libre: marks that are not words of the text are left out.
 - Mambu ya Nzambi: marks that are not words of the text are left out.
+- Amharic: marks that are not words of the text are left out.
+- Plateau Malagasy: marks that are not words of the text are left out; a sign the file writes in place of another is written as that one.
 
 The files under CC BY-SA 4.0 keep that licence. They are not made or approved by the people who hold the rights.
