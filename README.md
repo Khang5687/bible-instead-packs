@@ -42,6 +42,8 @@ Older files, for older apps: `web-ba92a68a6dea.zip`, `rv1909-13f186212951.zip`, 
 
 The two texts that come inside the app (KTHĐ 2015 and the Simplified Text): [app-texts.html](app-texts.html).
 
+The Old Testament word by word, in Hebrew and Aramaic ([words-ot-e06af80d618e.zip](words-ot-e06af80d618e.zip)): data by [STEP Bible](https://www.STEPBible.org), created from work at Tyndale House Cambridge, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), from [STEPBible-Data](https://github.com/STEPBible/STEPBible-Data), and others; `manifest.json` in the zip names every source, its licence and what was changed.
+
 ## Credits
 
 - **كتاب الحياة** (Arabic): Copyright © 1988, 1997, 2012 Biblica, Inc. The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
