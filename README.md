@@ -42,11 +42,11 @@ Older files, for older apps: `web-ba92a68a6dea.zip`, `rv1909-13f186212951.zip`, 
 
 The two texts that come inside the app (KTHĐ 2015 and the Simplified Text): [app-texts.html](app-texts.html).
 
-The Old Testament word by word, in Hebrew and Aramaic ([words-ot-e06af80d618e.zip](words-ot-e06af80d618e.zip)): data by [STEP Bible](https://www.STEPBible.org), created from work at Tyndale House Cambridge, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), from [STEPBible-Data](https://github.com/STEPBible/STEPBible-Data), and others; `manifest.json` in the zip names every source, its licence and what was changed.
-
-The Old Testament word by word, in Hebrew and Aramaic ([words-ot-e06af80d618e.zip](words-ot-e06af80d618e.zip)): data by [STEP Bible](https://www.STEPBible.org), created from work at Tyndale House Cambridge, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), from [STEPBible-Data](https://github.com/STEPBible/STEPBible-Data), and others; `manifest.json` in the zip names every source, its licence and what was changed.
-
 `pictures/`: the photos of the 3D Bible look "Photo", all from [Unsplash](https://unsplash.com/license), cut and scaled by us.
+
+The Old Testament word by word, in Hebrew and Aramaic ([words-ot-e06af80d618e.zip](words-ot-e06af80d618e.zip)): data by [STEP Bible](https://www.STEPBible.org), created from work at Tyndale House Cambridge, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), from [STEPBible-Data](https://github.com/STEPBible/STEPBible-Data), and others; `manifest.json` in the zip names every source, its licence and what was changed.
+
+Old pictures for the 3D Bible ([pictures-3fd5378ac62d.zip](pictures-3fd5378ac62d.zip)), all public domain: [Die Bibel in Bildern](https://archive.org/details/diebibelinbilder00schn) by Julius Schnorr von Carolsfeld, 1860; [The Parables of Our Lord](https://www.metmuseum.org/art/collection/search/354014) by John Everett Millais, engraved by the Dalziel Brothers, 1864 (scans: The Met, [CC0](https://www.metmuseum.org/hubs/open-access)); [The Pictorial Bible](https://archive.org/details/pictorialbible01kitt), vol. 1, edited by John Kitto, 1855 (the Vietnamese titles of its small cuts are translated by AI).
 
 ## Credits
 
