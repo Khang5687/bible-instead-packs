@@ -295,7 +295,7 @@ They were made on 2026-12-23 and 2026-12-29 from the files their makers give out
 | `thafb-94adaaa70d5d.zip` | พระคัมภีร์แห่งเสรีภาพ (ฉบับร่าง) | Thai | whole Bible | Public domain | [eBible.org](https://ebible.org/thafb/copyright.htm) |
 | `thr-43b767b22aed.zip` | Rana Tharu NT | Tharu, Rana | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/thr/copyright.htm) |
 | `lth-6317554cc461.zip` | Thur NT+ | Thur | 20 books | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/lth/copyright.htm) |
-| `ton-30cafe77ed6f.zip` | Ko e Tohi Tapu Kātoa | Tongan | whole Bible | Public domain | [eBible.org](https://ebible.org/ton/copyright.htm) |
+| `ton-ffb21fb071f3.zip` | Ko e Tohi Tapu Kātoa | Tongan | whole Bible | Public domain | [eBible.org](https://ebible.org/ton/copyright.htm) |
 | `kdl-41eb5b8db56a.zip` | Tsikimba OT | Tsikimba | 5 books | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/kdl/copyright.htm) |
 | `tsw-ca152cbc3658.zip` | Tsishingini OT | Tsishingini | 6 books | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/tsw/copyright.htm) |
 | `turobt-4aab2918949e.zip` | Açık Lisans Temel Türkçe Tercüme İncil | Turkish | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/turobt/copyright.htm) |
@@ -328,7 +328,7 @@ They were made on 2026-12-23 and 2026-12-29 from the files their makers give out
 | `ziw-2f5ac16419c1.zip` | Zigua New Testament | Zigua | New Testament | [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0) | [eBible.org](https://ebible.org/ziw/copyright.htm) |
 | `zin-f9b4a3f6f294.zip` | Zinza NT+ | Zinza | New Testament | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [eBible.org](https://ebible.org/zin/copyright.htm) |
 
-Older files, for older apps: `web-ba92a68a6dea.zip`, `rv1909-13f186212951.zip`, `nbv-504ef1fff0b4.zip`, `nbv-pt-77f5598a6a61.zip`, `biblia-livre-c193c306fcba.zip`, `luther1912-c1db3ad3db6b.zip`, `vandyck-bcfa89e6369a.zip`. Same Bibles, same words.
+Older files, for older apps: `web-ba92a68a6dea.zip`, `rv1909-13f186212951.zip`, `nbv-504ef1fff0b4.zip`, `nbv-pt-77f5598a6a61.zip`, `biblia-livre-c193c306fcba.zip`, `luther1912-c1db3ad3db6b.zip`, `vandyck-bcfa89e6369a.zip`, `ton-30cafe77ed6f.zip`. Same Bibles, same words.
 
 The two texts that come inside the app (KTHĐ 2015 and the Simplified Text): [app-texts.html](app-texts.html).
 
